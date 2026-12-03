@@ -123,5 +123,6 @@ The name is TraceCloak, as in cloaking a trace or log line. People who hear it s
 - Open VSX (Cursor, Windsurf, VSCodium): https://open-vsx.org/extension/tracecloak/tracecloak
 - JetBrains Marketplace: https://plugins.jetbrains.com/plugin/36549-tracecloak--secret-redaction
 - npm: https://www.npmjs.com/package/@tracecloak/core, https://www.npmjs.com/package/@tracecloak/node-sdk, https://www.npmjs.com/package/@tracecloak/console
+- Guide: How to Stop AI Coding Assistants from Leaking Your API Keys: https://dev.to/vinittailor/how-to-stop-ai-coding-assistants-from-leaking-your-api-keys-4-layer-defense-guide-j3l
 - Source and issues (Flutter SDK): https://github.com/vinittailor/tracecloak_flutter
 - Author: https://github.com/vinittailor

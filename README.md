@@ -48,7 +48,7 @@ This package masks secrets inside your Flutter app. The same TraceCloak rules al
 | Terminal CLI for AI agents (`tracecloak run`) | [`@tracecloak/core`](https://www.npmjs.com/package/@tracecloak/core) on npm |
 | Node.js logging and local MCP console | [`@tracecloak/node-sdk`](https://www.npmjs.com/package/@tracecloak/node-sdk), [`@tracecloak/console`](https://www.npmjs.com/package/@tracecloak/console) |
 
-See [ECOSYSTEM.md](https://github.com/vinittailor/tracecloak_flutter/blob/main/ECOSYSTEM.md) for what each tool covers and which ones to combine.
+See [ECOSYSTEM.md](https://github.com/vinittailor/tracecloak_flutter/blob/main/ECOSYSTEM.md) for what each tool covers and which ones to combine, and the guide [How to Stop AI Coding Assistants from Leaking Your API Keys](https://dev.to/vinittailor/how-to-stop-ai-coding-assistants-from-leaking-your-api-keys-4-layer-defense-guide-j3l) for the full setup with Cursor, Claude Code, VS Code and Flutter.
 
 ---
 
