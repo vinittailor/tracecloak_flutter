@@ -36,8 +36,25 @@ Every Flutter developer accidentally prints credentials during debugging: Stripe
 
 ---
 
+## TraceCloak for VS Code, Cursor, Android Studio and the terminal
+
+This package masks secrets inside your Flutter app. The same TraceCloak rules also ship as IDE extensions and a CLI, which mask the Debug Console, terminal output and AI ignore files with no code changes:
+
+| Tool | Where to get it |
+| :--- | :--- |
+| VS Code extension | [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=tracecloak.tracecloak) · `code --install-extension tracecloak.tracecloak` |
+| Cursor, Windsurf, VSCodium | [Open VSX](https://open-vsx.org/extension/tracecloak/tracecloak) |
+| Android Studio, IntelliJ IDEA | [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36549-tracecloak--secret-redaction) |
+| Terminal CLI for AI agents (`tracecloak run`) | [`@tracecloak/core`](https://www.npmjs.com/package/@tracecloak/core) on npm |
+| Node.js logging and local MCP console | [`@tracecloak/node-sdk`](https://www.npmjs.com/package/@tracecloak/node-sdk), [`@tracecloak/console`](https://www.npmjs.com/package/@tracecloak/console) |
+
+See [ECOSYSTEM.md](https://github.com/vinittailor/tracecloak_flutter/blob/main/ECOSYSTEM.md) for what each tool covers and which ones to combine.
+
+---
+
 ## Table of Contents
 
+- [TraceCloak for VS Code, Cursor, Android Studio and the terminal](#tracecloak-for-vs-code-cursor-android-studio-and-the-terminal)
 - [Quick Start](#quick-start)
 - [What is and isn't intercepted](#what-is-and-isnt-intercepted)
 - [Masking Modes](#masking-modes)
